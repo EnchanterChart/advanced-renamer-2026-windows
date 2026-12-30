@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Advanced Renamer 2026 logo" width="96"></p>
 <h1 align="center">Advanced Renamer 2026</h1>
 <p align="center">Windows batch renaming tool that combines 13 methods with tags, metadata, regular expressions and JavaScript, previews every new name and can undo a whole batch</p>
+<p align="center"><b>Advanced Renamer 2026 4.30 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-4.30-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -17,37 +20,36 @@ The window is built around a preview. Files and folders are collected in a list,
 
 ## Screenshots
 
-![Advanced Renamer main window with the file list, the rename methods panel and the New Name preview column](screenshots/advanced_renamer_main.png)
+![Advanced Renamer main window with the file list, the rename methods panel and the New Name preview column](screenshots/advanced-renamer-2026-2.png)
 
-![Annotated Advanced Renamer window showing the numbered steps from adding files to starting the batch](screenshots/advanced_renamer_guide.png)
+![Annotated Advanced Renamer window showing the numbered steps from adding files to starting the batch](screenshots/advanced-renamer-2026-1.png)
 
 <p align="center">
   <a href="https://software-expert.cc/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Stackable renaming methods:** New name, change case, remove, replace, add, move, renumber, trim, swap, character replacement, name list, timestamp and JavaScript methods can be combined in one batch.
-
 - **Preview and undo:** The New Name column updates as methods are added, and after a rename the whole batch can be reverted; presets save the method stack for reuse or sharing.
-
 - **Tags and metadata:** Names can be built from EXIF, XMP, IPTC, ID3 and video tags, including camera model, dimensions, shutter data, artist, album, codec, resolution and frame rate.
-
 - **Image and music organization:** Photo and music collections can be renamed by date taken, camera model or ID3 track data, and sorted into folders derived from those tags.
-
 - **GPS and reverse geocoding:** Coordinates embedded in photos and videos can be written into file names, and reverse geocoding turns them into city, state and country names from a database of over 100,000 cities.
-
 - **Regular expressions and scripts:** Patterns and wildcards replace parts of file and folder names, and the Script method runs JavaScript with autocomplete for both Advanced Renamer's scripting fields and built-in JavaScript methods.
-
 - **Batch modes:** A batch can rename in place, copy files to a new location or move them, with relative paths and tag-derived folder structures, plus timestamp changes.
-
 - **CSV import and project tags:** A CSV file can supply new names or tag values, using column headers as identifiers, and project tags or named counters can be set to ask for a value before the batch starts.
-
 - **Command line automation:** Saved batches can be run from the command line batch runner, which makes scheduled and scripted renames possible without opening the window.
-
 - **Dark theme and many languages:** The interface ships a dark theme and translations for around 30 languages, with full Unicode and UTF-8 file name support.
 
-## How it works
+## What's new in 4.30
+
+- **Stackable renaming methods**
+- **Preview and undo**
+- **Tags and metadata**
+- **Image and music organization**
+
+## How to install
 
 1. Press the download button on this page and save the Advanced Renamer installer, portable zip or Store package for Windows from the landing page.
 2. Run the installer if you want Explorer integration, or unpack the portable zip and start the executable directly.
@@ -118,6 +120,14 @@ Yes. Save a batch as a preset and run it from the command line batch runner, for
 
 </details>
 
+<details>
+<summary>Where can I download Advanced Renamer 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Advanced Renamer 2026 4.30 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: advanced renamer 2026 free download, advanced renamer 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -125,6 +135,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
