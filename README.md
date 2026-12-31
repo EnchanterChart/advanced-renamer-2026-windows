@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Advanced Renamer 2026 is the current Windows build of Kim Jensen's batch renaming utility, published by Hulubulu Software. Version 4.30 came out on 9 December 2026 and runs on Windows 10 and later; the download page offers an installer, a portable zip and a Microsoft Store package. Up to 13 renaming methods can be stacked in one batch, so adding a date from EXIF, trimming a prefix, replacing a word, changing case and inserting an incrementing number all happen in a single pass over the selected files.
@@ -25,7 +25,7 @@ The window is built around a preview. Files and folders are collected in a list,
 ![Annotated Advanced Renamer window showing the numbered steps from adding files to starting the batch](screenshots/advanced-renamer-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -133,7 +133,7 @@ Use the download button on this page — it opens the Advanced Renamer 2026 4.30
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
