@@ -1,146 +1,133 @@
-<p align="center"><img src="screenshots/logo.png" alt="Advanced Renamer 2026 logo" width="96"></p>
-<h1 align="center">Advanced Renamer 2026</h1>
-<p align="center">Windows batch renaming tool that combines 13 methods with tags, metadata, regular expressions and JavaScript, previews every new name and can undo a whole batch</p>
-<p align="center"><b>Advanced Renamer 2026 4.30 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
+<p align="center"><img src="screenshots/logo.png" alt="AVG TuneUp 2026 logo" width="96"></p>
+<h1 align="center">AVG TuneUp 2026</h1>
+<p align="center">PC optimizer for Windows that puts background apps to sleep, clears junk files and keeps installed programs up to date</p>
 <p align="center">
-  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
+  <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
-  <img alt="Version" src="https://img.shields.io/badge/version-4.30-informational">
+  <img alt="Version" src="https://img.shields.io/badge/version-2026-informational">
 </p>
-
-<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cv/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_avg-tuneup-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-Advanced Renamer 2026 is the current Windows build of Kim Jensen's batch renaming utility, published by Hulubulu Software. Version 4.30 came out on 9 December 2026 and runs on Windows 10 and later; the download page offers an installer, a portable zip and a Microsoft Store package. Up to 13 renaming methods can be stacked in one batch, so adding a date from EXIF, trimming a prefix, replacing a word, changing case and inserting an incrementing number all happen in a single pass over the selected files.
+AVG TuneUp 2026 is the current Windows edition of AVG's PC maintenance tool, sold on a yearly subscription with a 7-day trial. It is the consumer branch of a product line that AVG inherited from Norton Utilities, which is why the interface looks very close to Norton's own cleanup tools: the same scan window, the same category cards and the same background-maintenance scheduler.
 
-The window is built around a preview. Files and folders are collected in a list, each method is added to the batch from the left panel, and the New Name column shows the result before anything is touched on disk. A change counter sits in the status bar, name collisions can be set to fail or be resolved by a rule, and the entire batch can be undone after the fact. Version 4.30 expands the Script method with suggestions for built-in JavaScript methods and a new project object that exposes named counters and project tags to scripts, makes CSV imports use header names as tag identifiers, and shows the number of changes in the status bar. The same release line includes tag-based naming, CSV import, project tags that can prompt for values before a batch starts, and metadata reading from image, audio, video and document files. The button above leads to our own download page.
+The core of the program is Sleep Mode. It looks for programs that start with Windows, background processes and scheduled tasks, then pauses the ones you do not need at the moment and wakes them again when you open the program yourself. Alongside it sit a disk cleaner for temporary files and caches, a registry cleaner, a browser trace cleaner, a Software Updater that checks installed applications for newer versions, and an uninstaller that removes leftover files and registry keys.
+
+AVG runs the maintenance on a weekly schedule by default, so the scan happens without anyone pressing a button. The licence covers one PC per year at the entry tier, with multi-device tiers on the same page, and the same account works for the Mac, Android and iOS versions. This page describes features, requirements, the workflow and a short FAQ; the buttons above open our own download page.
 
 ## Screenshots
 
-![Advanced Renamer main window with the file list, the rename methods panel and the New Name preview column](screenshots/advanced-renamer-2026-2.png)
+![AVG TuneUp main window showing scan results and the steps to optimize the PC](screenshots/avgtuneup-2026-scan-results.png)
 
-![Annotated Advanced Renamer window showing the numbered steps from adding files to starting the batch](screenshots/advanced-renamer-2026-1.png)
+![AVG TuneUp Manage programs screen with Software Updater, Sleep Mode and App Uninstaller](screenshots/avgtuneup-2026-manage-programs.png)
+
+![AVG TuneUp scan listing temporary files, logs and caches with sizes to remove](screenshots/avgtuneup-2026-remove-junk.png)
 
 <p align="center">
-  <a href="https://software-expert.cv/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_avg-tuneup-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## Features
+## What's inside
 
+- **Sleep Mode:** Pauses programs that run in the background, including startup entries, background processes and scheduled tasks, and wakes them when you open them yourself.
+- **Junk file cleanup:** Removes temporary files, browser caches, downloads, program logs and leftovers from the system drive, with a size readout before anything is deleted.
+- **Registry cleaner:** Scans the Windows registry for invalid entries left by removed programs and offers them for cleanup after a check.
+- **Software Updater:** Checks the applications installed on the PC for newer releases and installs the updates, which closes the gaps that old versions leave open.
+- **App uninstaller:** Uninstalls a program together with its leftover folders and registry keys, and lists unused or bundled applications that can go.
+- **Browser cleanup:** Clears temporary files, tracking cookies and browsing traces from the supported browsers.
+- **Automatic maintenance:** A weekly schedule runs the scan and the cleanup on its own, so the PC is maintained without a manual launch.
+- **Startup and performance tools:** Shows what launches with Windows and lets you delay or disable entries, and reports on memory and disk usage after a scan.
+- **One licence, several platforms:** The same account activates the Windows, Mac, Android and iOS editions of AVG TuneUp.
 
-- **Stackable renaming methods:** New name, change case, remove, replace, add, move, renumber, trim, swap, character replacement, name list, timestamp and JavaScript methods can be combined in one batch.
-- **Preview and undo:** The New Name column updates as methods are added, and after a rename the whole batch can be reverted; presets save the method stack for reuse or sharing.
-- **Tags and metadata:** Names can be built from EXIF, XMP, IPTC, ID3 and video tags, including camera model, dimensions, shutter data, artist, album, codec, resolution and frame rate.
-- **Image and music organization:** Photo and music collections can be renamed by date taken, camera model or ID3 track data, and sorted into folders derived from those tags.
-- **GPS and reverse geocoding:** Coordinates embedded in photos and videos can be written into file names, and reverse geocoding turns them into city, state and country names from a database of over 100,000 cities.
-- **Regular expressions and scripts:** Patterns and wildcards replace parts of file and folder names, and the Script method runs JavaScript with autocomplete for both Advanced Renamer's scripting fields and built-in JavaScript methods.
-- **Batch modes:** A batch can rename in place, copy files to a new location or move them, with relative paths and tag-derived folder structures, plus timestamp changes.
-- **CSV import and project tags:** A CSV file can supply new names or tag values, using column headers as identifiers, and project tags or named counters can be set to ask for a value before the batch starts.
-- **Command line automation:** Saved batches can be run from the command line batch runner, which makes scheduled and scripted renames possible without opening the window.
-- **Dark theme and many languages:** The interface ships a dark theme and translations for around 30 languages, with full Unicode and UTF-8 file name support.
+## How it works
 
-## What's new in 4.30
-
-- **Stackable renaming methods**
-- **Preview and undo**
-- **Tags and metadata**
-- **Image and music organization**
-
-## How to install
-
-1. Press the download button on this page and save the Advanced Renamer installer, portable zip or Store package for Windows from the landing page.
-2. Run the installer if you want Explorer integration, or unpack the portable zip and start the executable directly.
-3. Add files or whole folders with Add files and Add folders, then drag or toggle files in the list to choose what the batch will touch.
-4. Add renaming methods from the methods panel on the left, for example New name with Tags, Remove, Replace or Increase numbers, and watch the New Name column update.
-5. Check the change counter in the status bar, start the batch with Rename Files or Rename Folders, and use the batch undo if the result is not what you wanted.
+1. Press a download button on this page, get the installer from the landing page and run it on Windows 10 or Windows 11.
+2. Sign in with an AVG account to activate the subscription or start the 7-day trial.
+3. Let the first scan finish. The results are grouped by category, with the amount of space each category would free.
+4. Review the categories and deselect anything you want to keep, then run the clean-up and the registry scan.
+5. Open Manage programs to put background programs to sleep, uninstall leftovers or check for updates, and set the automatic maintenance schedule in the settings.
 
 ## Requirements
 
 | Component | Supported | Preferred |
 |---|---|---|
-| Operating System | Windows 10 or newer | Windows 11 x64 |
-| Processor | Any x64 CPU | Modern dual-core CPU |
-| Memory (RAM) | 512 MB free | 2 GB or more for very large batches |
-| Disk Space | About 60 MB for the application | SSD when renaming hundreds of thousands of files |
-| Display | 1280 x 720 | 1920 x 1080 or higher |
-| Network | Not required; renaming runs offline | Any connection for updates |
+| Operating System | Windows 11, Windows 10, Windows 8.1 and Windows 7 (SP1) with current patches | Windows 11 or Windows 10, 64-bit |
+| Processor | Intel Pentium 4 or later / AMD Athlon 64 or later | Dual-core 2 GHz or faster |
+| Memory (RAM) | 1 GB minimum on 32-bit Windows, 2 GB on 64-bit | 4 GB or more |
+| Disk Space | About 1.5 GB free for the program and its data | SSD with 10 GB or more free |
+| Display | 1024 x 768 or higher | 1920 x 1080 |
+| Network | Needed for activation, updates and the Software Updater | Always-on broadband connection |
+| Account | An AVG My Account login is used to activate the licence | Account created before installation |
 
 ## Compatibility
 
-- Windows 10 and newer, with installer, portable zip and Microsoft Store packages; macOS 11+ and Linux builds exist for the same version
-- Files and folders on local drives, network shares and external drives, including Unicode and UTF-8 names
-- Metadata sources: EXIF, XMP and IPTC from images, ID3 from audio, tags from video, and property data from Office and PDF documents
-- CSV import for names and tag values, regular expressions and wildcards, JavaScript scripting via the Script method
-- Saved batches can be run from the command line batch runner for scheduled jobs
+- Windows 11, Windows 10, Windows 8.1 and Windows 7 SP1, 32-bit and 64-bit
+- The same licence also activates AVG TuneUp on macOS, Android and iOS
+- Supported browsers for the cleanup module: Chrome, Edge, Firefox and Internet Explorer
+- Works alongside AVG AntiVirus and AVG Internet Security without duplicate scans
+- An AVG account is required for activation; a 7-day trial needs no payment card
 
 ## FAQ
 
 <details>
-<summary>Is Advanced Renamer free?</summary>
+<summary>Is AVG TuneUp free?</summary>
 
-It is free for personal use, and a one-time license is required for commercial use. Licenses cover all future 4.xx versions, with no subscription. This repository documents the Windows build and does not host the official download.
-
-</details>
-
-<details>
-<summary>Which version is current in 2026?</summary>
-
-Version 4.30, released on 9 December 2026. The previous update, 4.29, arrived on 17 November 2026.
+No. It is a paid subscription with a 7-day free trial that does not ask for a payment card. If it is not cancelled, the trial turns into a yearly plan.
 
 </details>
 
 <details>
-<summary>What is new in 4.30?</summary>
+<summary>What does Sleep Mode actually do?</summary>
 
-The Script method now suggests built-in JavaScript methods with parameters and return types, a project object exposes named counters and project tags to scripts, the status bar shows the number of changes, and CSV imports can use column headers as tag identifiers.
-
-</details>
-
-<details>
-<summary>Can I undo a batch rename?</summary>
-
-Yes. Advanced Renamer keeps a record of the batch and can revert the complete operation, including batches that renamed or moved many files.
+It pauses programs that run in the background (startup entries, background processes and scheduled tasks) so they stop using CPU and memory, and wakes them when you open them yourself.
 
 </details>
 
 <details>
-<summary>Does it read photo and music metadata?</summary>
+<summary>Does AVG TuneUp replace an antivirus?</summary>
 
-Yes. EXIF, XMP and IPTC data from images, ID3 data from audio and tags from video files are available to the rename methods, and GPS coordinates can be turned into place names.
-
-</details>
-
-<details>
-<summary>Can renames be automated?</summary>
-
-Yes. Save a batch as a preset and run it from the command line batch runner, for example from a scheduled task or a script.
+No. It is a maintenance tool. AVG AntiVirus and AVG Internet Security handle malware; TuneUp handles cleaning, updates and performance.
 
 </details>
 
 <details>
-<summary>Where can I download Advanced Renamer 2026 for Windows 11/10?</summary>
+<summary>Can I use it on more than one PC?</summary>
 
-Use the download button on this page — it opens the Advanced Renamer 2026 4.30 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: advanced renamer 2026 free download, advanced renamer 2026 download for Windows.
+Yes, the licence comes in 1-device and 10-device tiers. The 10-device tier also covers Mac, Android and iOS.
 
 </details>
 
+<details>
+<summary>Will the registry cleaner damage Windows?</summary>
+
+The registry scan only offers entries it classifies as invalid and everything is reviewed before deletion. Registry cleaning helps with leftovers, but it is not a cure for a slow PC; Sleep Mode and disk cleanup usually free more.
+
+</details>
+
+<details>
+<summary>Can I cancel at any time?</summary>
+
+Yes, the subscription can be cancelled from the AVG account. AVG also offers a 30-day money-back guarantee on the first purchase.
+
+</details>
+
+<details>
+<summary>Where do the download buttons take me?</summary>
+
+To our own download page for AVG TuneUp. This repository is an independent reference page and does not host the vendor installer.
+
+</details>
 
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cv/download_advanced-renamer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_avg-tuneup-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-## Credits
-
-This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
-Released under the GPL-3.0 License. Copyright (c) 2026 Petr Svoboda.
+Released under the GPL-3.0 License. Copyright (c) 2026 Lukas Brandt.

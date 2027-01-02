@@ -1,5 +1,5 @@
-#ifndef PL_SDK_H
-#define PL_SDK_H
+#ifndef PL_TYPES_H
+#define PL_TYPES_H
 
 #include <stdint.h>
 #include <stddef.h>

@@ -1,6 +1,3 @@
-SUBDIRS = lib src include doc
-bin_PROGRAMS = advanced-renamer-2026
-advanced_renamer_2026_SOURCES = src/playlist.c src/events.c src/main.c
-EXTRA_DIST = NEWS AUTHORS README.md
+SUBDIRS = src lib include doc
+EXTRA_DIST = NEWS AUTHORS INSTALL
 ACLOCAL_AMFLAGS = -I autotools
-AM_CFLAGS = -Wall -O2 -fno-strict-aliasing

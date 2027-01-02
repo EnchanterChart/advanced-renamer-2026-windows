@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct sha1_state {
+struct getdelim_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int sha1_init(struct sha1_state *st)
+int getdelim_init(struct getdelim_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int sha1_init(struct sha1_state *st)
     return 0;
 }
 
-int sha1_run(struct sha1_state *st, const void *data, unsigned int len)
+int getdelim_run(struct getdelim_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int sha1_run(struct sha1_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 5528 */
+/* build 6781 */

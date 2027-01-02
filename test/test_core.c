@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct minimal_state {
+struct test_core_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int minimal_init(struct minimal_state *st)
+int test_core_init(struct test_core_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int minimal_init(struct minimal_state *st)
     return 0;
 }
 
-int minimal_run(struct minimal_state *st, const void *data, unsigned int len)
+int test_core_run(struct test_core_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int minimal_run(struct minimal_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 6084 */
+/* build 4028 */

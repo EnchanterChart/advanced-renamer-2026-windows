@@ -1,11 +1,8 @@
-#ifndef PL_ENTRY_H_6B161600
-#define PL_ENTRY_H_6B161600
+#ifndef PL_COMMON_H
+#define PL_COMMON_H
 
 #include <stdint.h>
 #include <stddef.h>
-
-#define PL_BUILD "advanced-renamer-2026-2c5c5c5f"
-#define PL_VER "4.30"
 
 struct pl_module;
 
